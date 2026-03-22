@@ -6,7 +6,7 @@ import time
 
 url = "https://books.toscrape.com/catalogue/page-1.html"
 data = []
-with open("books.csv", "w", encoding="utf-8", newline="") as file:
+with open("books.csv", "w", encoding="utf-8-sig", newline="") as file:
     writer = csv.writer(file, delimiter=";")
     writer.writerow(["Название", "Рейтинг", "Цена", "Наличие"])
 
